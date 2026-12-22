@@ -1,7 +1,9 @@
-lname: Build APK
+name: Build APK
 on:
   workflow_dispatch:
   push:
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -22,3 +24,8 @@ jobs:
         with:
           name: DauTruongBoTui-apk
           path: work/DauTruongBoTui/app/build/outputs/apk/debug/app-debug.apk
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: apk-${{ github.run_number }}
+          name: APK build ${{ github.run_number }}
+          files: work/DauTruongBoTui/app/build/outputs/apk/debug/app-debug.apk
