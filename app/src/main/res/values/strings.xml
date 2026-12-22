@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Đấu Trường Bỏ Túi</string>
+    <string name="loading_game">Đang tải đấu trường…</string>
+    <string name="export_saved">Đã lưu tệp sao lưu</string>
+    <string name="export_failed">Không thể lưu tệp sao lưu</string>
+    <string name="dialog_ok">OK</string>
+    <string name="dialog_cancel">Hủy</string>
+    <string name="app_logo_description">Biểu tượng Đấu Trường Bỏ Túi</string>
+</resources>

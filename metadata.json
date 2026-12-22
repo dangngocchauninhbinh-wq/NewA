@@ -1,0 +1,6 @@
+{
+  "name": "Đấu Trường Bỏ Túi",
+  "description": "PocketRogue — Đấu Trường Bỏ Túi: Rogue. Game roguelike đấu quái thú bỏ túi chạy trực tiếp trên Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
